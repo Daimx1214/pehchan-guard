@@ -50,7 +50,19 @@ pehchan-guard/
 └── release/              # Model card
 ```
 
+## Getting Started
+
+Requires [Ollama](https://ollama.com) running locally with the fine-tuned model created from the included `Modelfile` (GGUF weights are not committed to this repo — see `release/model_card.md`). Python 3.8+, no extra packages.
+
+```bash
+ollama create pehchan-guard -f Modelfile   # once the GGUF file is in place
+python pehchan_demo.py                     # interactive CLI: paste text, press Enter
+python pehchan_demo.py "text here"         # one-shot redaction
+python pehchan_web.py                      # local web UI at http://127.0.0.1:8765
+```
+
 ## Author
 
 **Daim Ali** — Full Stack Developer
-[LinkedIn](https://www.linkedin.com/in/daimx1214) · [Portfolio](https://daim-portfolio-wine.vercel.app)
+
+[Portfolio](https://daim-portfolio-wine.vercel.app) · [LinkedIn](https://www.linkedin.com/in/daimx1214) · [Fiverr](https://www.fiverr.com/daimx1214) · [Email](mailto:daimx1214@gmail.com)
